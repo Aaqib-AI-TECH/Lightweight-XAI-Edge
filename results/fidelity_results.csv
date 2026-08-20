@@ -1,0 +1,8 @@
+cosine_similarity,rank_correlation,top5_overlap,mse,method
+0.9821,0.7996,1.0,9.1e-05,kernel_bg200
+0.9822,0.8298,1.0,0.000145,kernel_bg100
+0.9819,0.7956,1.0,0.000167,kernel_bg50
+0.9821,0.7651,1.0,0.000217,kernel_bg25
+0.9999,0.9606,1.0,0.0,tree_top10
+0.9804,0.7943,1.0,4.7e-05,tree_top5
+0.8525,0.6531,0.8,0.000339,tree_top3

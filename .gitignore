@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+results/*.csv
+results/*.npy
+results/*.joblib
+results/*.png
+.DS_Store
+*.egg-info/
